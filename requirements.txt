@@ -1,0 +1,26 @@
+# Dependencias para el proyecto CapturaRadio
+# Instalar con: pip install -r requirements.txt
+
+# Herramientas de transcripción
+whisper
+faster-whisper
+vosk
+
+# API de Mistral AI
+mistralai
+
+# Modelos locales de Mistral (Hugging Face)
+transformers>=4.30.0
+sentencepiece
+accelerate
+torch>=2.0.0
+
+# Herramientas de procesamiento de audio
+sox
+ffmpeg-python
+librosa
+numpy
+matplotlib
+
+# Utilidades generales
+python-dotenv
